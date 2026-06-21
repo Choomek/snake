@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -fdiagnostics-color=always -o CMakeFiles/untitled1.dir/main.cpp.o -c /home/choomek/Documents/clion/projekty/obiektowka/snake292778/main.cpp",
+  "file": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/main.cpp",
+  "output": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/cmake-build-debug/CMakeFiles/untitled1.dir/main.cpp.o"
+},
+{
+  "directory": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -fdiagnostics-color=always -o CMakeFiles/untitled1.dir/GameManager.cpp.o -c /home/choomek/Documents/clion/projekty/obiektowka/snake292778/GameManager.cpp",
+  "file": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/GameManager.cpp",
+  "output": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/cmake-build-debug/CMakeFiles/untitled1.dir/GameManager.cpp.o"
+},
+{
+  "directory": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -fdiagnostics-color=always -o CMakeFiles/untitled1.dir/Board.cpp.o -c /home/choomek/Documents/clion/projekty/obiektowka/snake292778/Board.cpp",
+  "file": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/Board.cpp",
+  "output": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/cmake-build-debug/CMakeFiles/untitled1.dir/Board.cpp.o"
+},
+{
+  "directory": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -fdiagnostics-color=always -o CMakeFiles/untitled1.dir/Snake.cpp.o -c /home/choomek/Documents/clion/projekty/obiektowka/snake292778/Snake.cpp",
+  "file": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/Snake.cpp",
+  "output": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/cmake-build-debug/CMakeFiles/untitled1.dir/Snake.cpp.o"
+},
+{
+  "directory": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -fdiagnostics-color=always -o CMakeFiles/untitled1.dir/SFMLController.cpp.o -c /home/choomek/Documents/clion/projekty/obiektowka/snake292778/SFMLController.cpp",
+  "file": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/SFMLController.cpp",
+  "output": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/cmake-build-debug/CMakeFiles/untitled1.dir/SFMLController.cpp.o"
+},
+{
+  "directory": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -fdiagnostics-color=always -o CMakeFiles/untitled1.dir/SFMLGame.cpp.o -c /home/choomek/Documents/clion/projekty/obiektowka/snake292778/SFMLGame.cpp",
+  "file": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/SFMLGame.cpp",
+  "output": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/cmake-build-debug/CMakeFiles/untitled1.dir/SFMLGame.cpp.o"
+},
+{
+  "directory": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -fdiagnostics-color=always -o CMakeFiles/untitled1.dir/SFMLMenu.cpp.o -c /home/choomek/Documents/clion/projekty/obiektowka/snake292778/SFMLMenu.cpp",
+  "file": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/SFMLMenu.cpp",
+  "output": "/home/choomek/Documents/clion/projekty/obiektowka/snake292778/cmake-build-debug/CMakeFiles/untitled1.dir/SFMLMenu.cpp.o"
+}
+]
